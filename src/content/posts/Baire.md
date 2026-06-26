@@ -2,7 +2,7 @@
 title: Baire纲定理
 published: 2026-06-26
 pinned: true
-description:介绍泛函分析里面一个至关重要的定理
+description: 介绍泛函分析里面一个至关重要的定理
 tags: [Markdown, Blogging]
 category: Examples
 licenseName: "Unlicensed"
